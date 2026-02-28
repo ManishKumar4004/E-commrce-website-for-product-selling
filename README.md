@@ -1,13 +1,13 @@
-# 🛒 E-Commerce Website for Product Selling
+# 🛒 Product Management System
 
-This is a **Java Spring Boot-based E-Commerce application** designed to help sellers easily upload and manage their products online.  
+This is a **Java Spring Boot-based product-Management application** designed to help sellers easily upload and manage their products online.  
 The project uses **temporary in-memory data storage**, which means product data is not persisted after the application restarts.
 
 ---
 
 ## 🚀 Features
 
-- **Seller Dashboard**
+- **User Dashboard**
   - Add new products with multiple details:
     - Product Photo
     - Brand Name
